@@ -1,0 +1,788 @@
+{
+ "generatedAt": "2026-12-21T16:38:40.636Z",
+ "failedFeeds": [],
+ "missions": [
+  {
+   "agency": "nasa",
+   "mission": "Nancy Grace Roman Space Telescope",
+   "profile": "Wide-field infrared survey telescope with a Hubble-class mirror but a field of view roughly one hundred times larger, built to study dark energy and find exoplanets through microlensing and direct imaging.",
+   "status": "At operating orbit; first images released Dec 2026",
+   "launched": "Sep 2026",
+   "expected": "5-year primary mission; propellant for ~22 years"
+  },
+  {
+   "agency": "nasa",
+   "mission": "James Webb Space Telescope",
+   "profile": "NASA/ESA/CSA infrared flagship observing from Sun–Earth L2, covering everything from the first galaxies to exoplanet atmospheres.",
+   "status": "Operating",
+   "launched": "25 Dec 2021",
+   "expected": "20+ year propellant lifetime"
+  },
+  {
+   "agency": "nasa",
+   "mission": "Hubble Space Telescope",
+   "profile": "The veteran NASA/ESA optical and ultraviolet observatory in low Earth orbit, still producing frontline science in its fourth decade.",
+   "status": "Operating; NASA exploring commercial servicing",
+   "launched": "24 Apr 1990"
+  },
+  {
+   "agency": "nasa",
+   "mission": "Artemis",
+   "profile": "NASA's programme to return astronauts to the Moon with commercial and international partners. Artemis II flew the first crewed mission in April 2026; under an accelerated plan, Artemis III will send four astronauts to low Earth orbit in 2027 to test critical systems ahead of a lunar landing targeted for 2028.",
+   "status": "Artemis III in preparation; landing targeted 2028"
+  },
+  {
+   "agency": "nasa",
+   "mission": "Jupiter & Outer Planets",
+   "profile": "Europa Clipper is en route to assess the habitability of Jupiter's moon Europa, arriving in 2030; ESA's JUICE mission follows to the icy moons in 2031. NASA's Dragonfly mission to Saturn's moon Titan is planned for 2028.",
+   "status": "In transit; final Earth gravity assist 3 Dec 2026",
+   "launched": "Oct 2024 (Clipper)"
+  },
+  {
+   "agency": "nasa",
+   "mission": "Solar Missions",
+   "profile": "Parker Solar Probe flies repeated record-close passes through the Sun's corona to trace how the solar wind is heated and accelerated.",
+   "status": "Operating; 30th perihelion completed Dec 2026",
+   "launched": "12 Aug 2018",
+   "expected": "Extended operations"
+  },
+  {
+   "agency": "nasa",
+   "mission": "Mars",
+   "profile": "NASA's surface fleet — the Perseverance and Curiosity rovers — continues exploring Jezero and Gale craters, with orbiters relaying data overhead. The twin ESCAPADE orbiters, which will study how the solar wind strips Mars's atmosphere, are en route after powered Earth flybys.",
+   "status": "Operating; Perseverance set off-world driving record Oct 2026"
+  },
+  {
+   "agency": "nasa",
+   "mission": "International Space Station",
+   "profile": "Continuously crewed orbital laboratory operated with international partners, hosting rotating crews and microgravity research. Crew-13 took over in October 2026 after Crew-12 returned.",
+   "status": "Operating; NG CRS-25 cargo launched Nov 2026",
+   "launched": "First module 1998",
+   "expected": "Operations planned through 2030"
+  },
+  {
+   "agency": "esa",
+   "mission": "BepiColombo (Mercury)",
+   "profile": "Joint ESA/JAXA mission to Mercury. After an eight-year cruise it entered Mercury orbit on 21 November 2026, and in December ESA's Mercury Planetary Orbiter and JAXA's Mio separated into two independent orbiters ahead of science operations.",
+   "status": "Two orbiters at Mercury; separated Dec 2026",
+   "launched": "20 Oct 2018",
+   "expected": "1-year science mission, extendable"
+  },
+  {
+   "agency": "esa",
+   "mission": "Earth Observation",
+   "profile": "ESA's Earth-watching fleet: the Copernicus Sentinels monitor land, ocean and atmosphere, joined by EarthCARE studying clouds and aerosols, Sentinel-3C, the FLEX Earth Explorer, which will map plant fluorescence globally, and the MetOp Second Generation weather satellites.",
+   "status": "Operating; MetOp-SG-B1 launch moved to 22 Dec 2026 (weather)"
+  },
+  {
+   "agency": "esa",
+   "mission": "Solar Missions",
+   "profile": "Solar Orbiter studies the Sun at close range and from progressively tilted orbits, returning the first good views of the solar poles.",
+   "status": "Operating; Venus flyby upcoming",
+   "launched": "10 Feb 2020"
+  },
+  {
+   "agency": "isro",
+   "mission": "Gaganyaan",
+   "profile": "India's human spaceflight programme, working toward its first crewed orbital mission through uncrewed test flights and recovery testing.",
+   "status": "In development; crew module up-righting and main parachute tests completed Dec 2026; uncrewed G1 targeted 2027"
+  },
+  {
+   "agency": "isro",
+   "mission": "EOS-05",
+   "profile": "Earth observation satellite providing imaging over the Indian region from geostationary orbit.",
+   "status": "In geostationary orbit",
+   "launched": "2026"
+  },
+  {
+   "agency": "isro",
+   "mission": "LVM3",
+   "profile": "India's heaviest operational launch vehicle, used for Chandrayaan-3 and slated for Gaganyaan, powered by the CE20 cryogenic upper stage.",
+   "status": "Operational"
+  },
+  {
+   "agency": "isro",
+   "mission": "GSLV",
+   "profile": "India's Geosynchronous Satellite Launch Vehicle, a three-stage launcher with an indigenous cryogenic upper stage, used to place communication, navigation and Earth-observation satellites into geosynchronous transfer orbit.",
+   "status": "Operational; cryogenic engine cleared for next flight"
+  },
+  {
+   "agency": "cnsa",
+   "mission": "Chang'e Lunar Program",
+   "profile": "China's robotic lunar programme. Chang'e-6 returned the first far-side samples in 2024; Chang'e-7 and -8 target the lunar south pole ahead of a planned research station.",
+   "status": "Ongoing; Chang'e-7 postponed"
+  },
+  {
+   "agency": "cnsa",
+   "mission": "Tianwen Program",
+   "profile": "China's planetary exploration line: Tianwen-1 orbits Mars, Tianwen-2 is sampling the quasi-satellite Kamo'oalewa for return to Earth, Tianwen-3 aims to return samples from Mars, and Tianwen-4 will travel to the Jupiter system and attempt a landing on Callisto.",
+   "status": "Ongoing; Tianwen-2 collected first asteroid samples Dec 2026",
+   "expected": "Tianwen-3 launch targeted 2028; Mars sample return around 2031"
+  },
+  {
+   "agency": "nsf-doe",
+   "mission": "Vera C. Rubin Observatory",
+   "profile": "8.4-metre survey telescope in Chile with the largest digital camera ever built, imaging the entire southern sky every few nights.",
+   "status": "Inaugurated Dec 2026; LSST in full operations",
+   "expected": "10-year Legacy Survey of Space and Time"
+  },
+  {
+   "agency": "nasa",
+   "mission": "Earth Observation",
+   "profile": "NASA's Earth-observing satellites, including the NASA/USGS Landsat series, track land, ice, ocean and atmosphere, supported by a ground network of geodetic instruments that measures satellite orbits and Earth's shape.",
+   "status": "Operating"
+  },
+  {
+   "agency": "esa",
+   "mission": "Jupiter & Outer Planets",
+   "profile": "ESA's Jupiter Icy Moons Explorer (Juice) is cruising to Jupiter using a series of planetary gravity assists, to study Ganymede, Callisto and Europa from 2031.",
+   "status": "In transit; Earth flyby completed 28 Sep 2026",
+   "launched": "14 Apr 2023"
+  },
+  {
+   "agency": "esa",
+   "mission": "Mars",
+   "profile": "Mars Express, ESA's longest-serving Mars orbiter, images and maps the planet's surface, subsurface and atmosphere.",
+   "status": "Operating",
+   "launched": "2 Jun 2003"
+  },
+  {
+   "agency": "jaxa",
+   "mission": "XRISM",
+   "profile": "JAXA-led X-ray Imaging and Spectroscopy Mission, built with NASA, performing high-resolution X-ray spectroscopy of hot cosmic plasmas, from galaxy clusters to compact binary stars.",
+   "status": "Operating",
+   "launched": "Sep 2023"
+  },
+  {
+   "agency": "nasa",
+   "mission": "COSI",
+   "profile": "Compton Spectrometer and Imager, a NASA Small Explorer gamma-ray telescope being built at UC Berkeley to map how chemical elements form in the Milky Way.",
+   "status": "In integration"
+  },
+  {
+   "agency": "nasa",
+   "mission": "Chandra X-ray Observatory",
+   "profile": "NASA's flagship X-ray observatory, studying hot and energetic regions of the universe such as black holes, supernova remnants and galaxy clusters from a high elliptical Earth orbit.",
+   "status": "Operating",
+   "launched": "23 Jul 1999"
+  },
+  {
+   "agency": "cnsa",
+   "mission": "Tiangong Space Station",
+   "profile": "China's modular space station in low Earth orbit, continuously crewed by rotating Shenzhou crews. In November 2026 it hosted its first foreign astronaut, from Pakistan, who flew up on Shenzhou-24 and returned on Shenzhou-23.",
+   "status": "Operating; Shenzhou-24 crew aboard",
+   "launched": "Apr 2021 (core module)"
+  },
+  {
+   "agency": "isro",
+   "mission": "NVS-03",
+   "profile": "Second-generation satellite for India's NavIC regional navigation system, part of the NVS series replacing the original IRNSS satellites.",
+   "status": "In orbit",
+   "launched": "30 Oct 2026"
+  },
+  {
+   "agency": "nasa",
+   "mission": "DAVINCI",
+   "profile": "Deep Atmosphere Venus Investigation of Noble gases, Chemistry, and Imaging: a NASA Venus mission whose descent probe will study the planet's deep atmosphere.",
+   "status": "In development"
+  },
+  {
+   "agency": "esa",
+   "mission": "Smile",
+   "profile": "Solar wind Magnetosphere Ionosphere Link Explorer, a joint ESA–Chinese Academy of Sciences mission imaging how Earth's magnetosphere responds to the solar wind.",
+   "status": "Science operations",
+   "launched": "19 May 2026"
+  },
+  {
+   "agency": "nasa",
+   "mission": "PRIMA",
+   "profile": "PRobe far-Infrared Mission for Astrophysics, a far-infrared observatory and the first mission in NASA’s new Probe Explorers class of astrophysics missions.",
+   "status": "Selected Sep 2026; in development"
+  },
+  {
+   "agency": "isro",
+   "mission": "TRISHNA",
+   "profile": "Thermal infraRed Imaging Satellite for High-resolution Natural resource Assessment, a joint ISRO–CNES mission to map land and water surface temperature for water-use and climate monitoring.",
+   "status": "In development"
+  },
+  {
+   "agency": "esa",
+   "mission": "Euclid",
+   "profile": "ESA's wide-field space telescope mapping the shapes and distribution of billions of galaxies across a third of the sky to probe dark matter and dark energy.",
+   "status": "Operating",
+   "launched": "1 Jul 2023",
+   "expected": "6-year survey"
+  },
+  {
+   "agency": "jaxa",
+   "mission": "MMX (Martian Moons eXploration)",
+   "profile": "JAXA mission to Mars's moons Phobos and Deimos that will land on Phobos, collect a surface sample and return it to Earth — the first sample return from the Martian system.",
+   "status": "In flight; onboard camera returning images Dec 2026",
+   "expected": "Sample return to Earth planned for 2031"
+  },
+  {
+   "agency": "isro",
+   "mission": "Solar Missions",
+   "profile": "Aditya-L1, India's first dedicated solar observatory, studies the Sun's corona, chromosphere and solar wind from a halo orbit around the Sun–Earth L1 point.",
+   "status": "Operating",
+   "launched": "2 Sep 2023"
+  },
+  {
+   "agency": "nasa",
+   "mission": "NEO Surveyor",
+   "profile": "Near-Earth Object Surveyor, a NASA infrared space telescope designed to find and characterise potentially hazardous asteroids and comets that approach Earth.",
+   "status": "In integration and testing"
+  },
+  {
+   "agency": "esa",
+   "mission": "Hera",
+   "profile": "ESA's planetary defence mission to the binary asteroid system Didymos–Dimorphos, surveying the aftermath of NASA's DART impact on Dimorphos.",
+   "status": "Closing in on Didymos system; boulders detected around both bodies",
+   "launched": "7 Oct 2024"
+  },
+  {
+   "agency": "esa",
+   "mission": "ERMIS",
+   "profile": "Technology-demonstration CubeSats supported by ESA and developed with the National and Kapodistrian University of Athens, testing optical communications on small satellites.",
+   "status": "ERMIS-3 laser link to ground achieved"
+  },
+  {
+   "agency": "nasa",
+   "mission": "Voyager",
+   "profile": "NASA's twin Voyager spacecraft, launched in 1977, flew past the outer planets and are now in interstellar space; Voyager 1 is the most distant human-made object.",
+   "status": "Operating; Voyager 1 nearing one light-day from Earth",
+   "launched": "1977"
+  },
+  {
+   "agency": "esa",
+   "mission": "Plasma Observatory",
+   "profile": "ESA medium-class mission of seven coordinated spacecraft that will track how the Sun's energy moves through Earth's magnetic shield across different scales of distance and time.",
+   "status": "Selected Nov 2026; in development"
+  },
+  {
+   "agency": "esa",
+   "mission": "Gaia",
+   "profile": "ESA's astrometry mission that mapped the positions, distances and motions of nearly two billion stars in the Milky Way, building the most precise 3D map of our galaxy.",
+   "status": "Observations complete; Data Release 4 published 2 Dec 2026",
+   "launched": "19 Dec 2013"
+  },
+  {
+   "agency": "esa",
+   "mission": "Galileo",
+   "profile": "Europe's global navigation satellite system. Galileo Second Generation satellites, with a new signal generator among other upgrades, will join the current fleet in the coming years.",
+   "status": "Operating; second generation in development"
+  },
+  {
+   "agency": "jaxa",
+   "mission": "SLIM",
+   "profile": "Smart Lander for Investigating Moon, a JAXA lunar lander that demonstrated pinpoint landing on the Moon in January 2024.",
+   "status": "Mission complete; science results published Dec 2026",
+   "launched": "Sep 2023"
+  },
+  {
+   "agency": "nasa",
+   "mission": "OSIRIS-APEX",
+   "profile": "The extended mission of NASA's OSIRIS-REx spacecraft, which returned asteroid Bennu samples in 2023, now heading for asteroid Apophis after its 2029 close approach to Earth.",
+   "status": "In transit to Apophis",
+   "launched": "Sep 2016 (as OSIRIS-REx)"
+  }
+ ],
+ "items": [
+  {
+   "id": 0,
+   "title": "New signal generator for Galileo Second Generation satellites",
+   "agency": "esa",
+   "mission": "Galileo",
+   "publishedAt": "2026-12-21T15:12:00.000Z",
+   "summary": "Sixteen Galileo Second Generation satellites will join the current navigation fleet in the coming years. ESA describes their new signal generator, the spacecraft's 'brain', among features that improve positioning, navigation and timing.",
+   "images": [
+    "https://media.esa.int/global/public/common/misc/2026/10/400962/image-thumb__400962__fit_large/2025-1.057806b2.webp"
+   ],
+   "sources": [
+    {
+     "name": "ESA Top News",
+     "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "title": "Hubble data helps reveal the interior of dwarf planet Haumea",
+   "agency": "nasa",
+   "mission": "Hubble Space Telescope",
+   "publishedAt": "2026-12-21T15:00:28.000Z",
+   "summary": "Data collected by the Hubble Space Telescope is helping scientists work out the interior structure of Haumea, an egg-shaped dwarf planet beyond Neptune.",
+   "images": [],
+   "sources": [
+    {
+     "name": "NASA News",
+     "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "ISRO develops and tests Crew Module Up-righting System for Gaganyaan G1",
+   "agency": "isro",
+   "mission": "Gaganyaan",
+   "publishedAt": "2026-12-21T14:18:16.000Z",
+   "summary": "ISRO has successfully developed and tested the Crew Module Up-righting System (CMUS), which keeps the Gaganyaan capsule upright after splashdown at sea. It is one of two key crew-module safety tests ISRO completed in a week ahead of the uncrewed G1 mission planned for 2027.",
+   "images": [],
+   "sources": [
+    {
+     "name": "ISRO",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbG9DMDE4YWswd2ZYZDBTaGc4UmdOekJqejB1SnR3ZWFObE8zeWVHX3ZMNkdNdm1rYmZ2VDdobllhSlpLN1FmSVIybDZjTWtOQXBvZFZLMWlMbDhIeTZTSFhJTzNkWXhaenZMTDZvbWo2UmtIeEF0STlmaDhGNEZrVm1TQ2ZNcnM?oc=5"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQOWZFYlRBbjB1QVdTdFoteDhfQkFYV1c2SHFfZUM2OERPcFVTa2I2cGhJVGJqNjhrN1RtV2Q4MllfTnVTSEZRenBrWE5kQWFJY0pLeWNTNlhqNVlyVW1iOVhybkpocEMwMFpYaTBOTlBvMmhlTU5mUy1PWkpmMDdqMTBRRExrcmJ6QU5BMFd3SWtBY0NTY0xtck40RWpkakVPT1RUTVZaNlVrUFNRcmtBYkY0TDF1bGN6LWhPckhENElwelRiclE4d1pxYnRIR002X2xscjJWbVFtZW1HQWNkOXcwWGtvMjJEajMwZTNSYkoxSHlZdzRjb2R3eGlWV0Q0QlpreDdRREZ2Z21WMFBZQUpn0gGYAkFVX3lxTE9zNjZhZlg0ZGNlQlBFaERtSE03VGdHdmFld3FNSWN4Z1gtT1EyNVE1bDRtWVF4LXRubEJwSWhUV1lFQ1dqc1YwMXBPNFVYeVBIWEVQZXkzOXFDblhFaVRrSUJXZnVuS2o0b2FmbnpuMkM5ZVBlZlFYODQyNFYyMU54MDRxUWloVFh0MU40VGd4enNUcUhYbU84d3BNbkNFODQ1cVNtakdYTGxjN21WWDc2RnhaeGFqMXE4bEFSd2xxVG9lajI3NUZENWdEdGZYdTF3TXNieFRjNG1lUWVfZlAxZXBXakkzbWpQWWJnc1BzbklwNDZBRldnUDB0RE1VY0txcG1SVmhjQ3htYkN1SUxTWDluYXNFLTk?oc=5"
+    },
+    {
+     "name": "The Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVkZ4ODhLbWQxSWhuQ3ZXekM5TzFiWWJsZl82b3BnaDhHaUM0cGpxbWgtSjN4NUh1dnIzT0N1VGpDbFo5Z2liYUQ5NlpFNVd6S3FSS0U3WE9JOUVzTmd0RTEyN3ZtOGh0bWhSZlpScjJvRXVFaXJ0a0xkTWxMejB3U3hTZGdYYmhBYjlVY1Q0U1BfeWJNVnZTN3BXa2hlYWZrTWNDbFJSUkNDRWRqdDlZVDJnNnM3cExpTmZmNg?oc=5"
+    },
+    {
+     "name": "The Hans India",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM3NZMFdkN2ZLWXJFWUFaclBtZXl6VWQ4SG5UQXdYS1hOemJySE9JMExPWW9KUUFxazdIZEUxUlhGZktrTWJYWXJQMVRyVWFfbk82ekVVUVNxNzlDNkdIYW9NYnBGN1p3NW55SU1GNTVzajdWdXhZeFJPZzUxZjZQYUo1YWU5Q3ByX2RvSHdMZUV3TXBkQ2RRNTlkR1kyRTFSMm1WU3dpZ1JLYkJx0gGyAUFVX3lxTE5uWGRqazJSekltem10c0ZNU21BNWtRTF9ienlLY2FKWk9rYUw1VFQwX3dFR3FhS2pQUmFzNm1nd3JlbXN5RkJlU2Y4NkZiSUdROUdoUzVaQXF0YnZEcXBrNEpxZXhTcGNLN2JCRTRVMkZDZ3Atbjkxem5FZkFFeXJkbVhMaFhlNkExWXZpQVkwd3hfZUJCcWNwekpFMVNGMEdJUXNNYlY4VXZvM0U1dVBOVGc?oc=5"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Hera finds boulders swarming around Didymos and Dimorphos",
+   "agency": "esa",
+   "mission": "Hera",
+   "publishedAt": "2026-12-21T13:58:23.000Z",
+   "summary": "As ESA's Hera planetary defence mission approached the binary asteroid system this autumn, its instruments detected numerous bright points: small boulders orbiting the two main bodies.",
+   "images": [
+    "https://media.esa.int/global/public/common/misc/2026/12/outreach-trm3b-framed-v2-ezgif-com-optimize.gif"
+   ],
+   "sources": [
+    {
+     "name": "ESA Top News",
+     "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "title": "SLIM lunar lander science results published in Science and Science Advances",
+   "agency": "jaxa",
+   "mission": "SLIM",
+   "publishedAt": "2026-12-21T06:00:00.000Z",
+   "summary": "JAXA announced that scientific findings from the Smart Lander for Investigating Moon (SLIM) have been published in the journals Science and Science Advances.",
+   "images": [],
+   "sources": [
+    {
+     "name": "JAXA Press Releases",
+     "url": "https://global.jaxa.jp/press/2026/12/20261221-1_e.html"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "title": "APOD: NGC 1365, the Great Barred Spiral Galaxy",
+   "agency": "nasa",
+   "mission": null,
+   "publishedAt": "2026-12-21T05:05:00.000Z",
+   "summary": "NASA's Astronomy Picture of the Day for 21 December features NGC 1365, known as the Great Barred Spiral Galaxy.",
+   "images": [],
+   "sources": [
+    {
+     "name": "NASA News",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Chinese astronauts advance experiments aboard Tiangong",
+   "agency": "cnsa",
+   "mission": "Tiangong Space Station",
+   "publishedAt": "2026-12-20T23:00:00.000Z",
+   "summary": "The crew aboard China's Tiangong space station is continuing a programme of scientific experiments in orbit.",
+   "images": [],
+   "sources": [
+    {
+     "name": "Modern Ghana",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tZ2ZxdWtLZ1JYR0xQQmRTN2VJZVJhRWktWk9XTi1VS1Fhbi1BdkhiMkxLaFcyeXB5aEJORVR0OVVmcE1Yb0lmcjEtQ29BQWxUTDhNZWlOcGVaSkFrUkVtZ9IBXEFVX3lxTE9ydWZTUTZRUUtGaEs1RU90Ung3aU1VdnVLZk41d3FNQVNXcEhNWnp5NkhXSnBSX3VKLXNZMEFUQVNHUHdHekZKZDcxc1M3MC1wYl92VjNqQU1XWmJF?oc=5"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Solar Orbiter flies through a magnetic twist in the solar wind",
+   "agency": "esa",
+   "mission": "Solar Missions",
+   "publishedAt": "2026-12-20T17:18:06.000Z",
+   "summary": "ESA's Solar Orbiter passed through a twisted magnetic structure in the solar wind, and its measurements shed light on an open question about the Sun.",
+   "images": [],
+   "sources": [
+    {
+     "name": "SciTechDaily",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQakQwYTI2S1VtSUdwZ3ppa21lWEZ1Umlmemdqc2E3a2JHLXlVakVCaEI2UWRwWTFrUXl6U3lnb3VVQlRDTWpEU081RXJVUU11b2U2WUpIdDFGdVlDSDA3NDkxQmlyN05kVWdoWFlURURHY2pXSVotcjBSOGpRYmlHM0VMbnJIUWRWcGItQlpBdWdYajRyZmdtVkpCZzdRYVcyUlI0Q1Zta0xTZ2c?oc=5"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "title": "Roman captures 10 million stars in a portrait of a neighbouring galaxy",
+   "agency": "nasa",
+   "mission": "Nancy Grace Roman Space Telescope",
+   "publishedAt": "2026-12-20T16:08:51.000Z",
+   "summary": "One of the Roman Space Telescope's early images shows about 10 million stars in a nearby neighbour of the Milky Way.",
+   "images": [],
+   "sources": [
+    {
+     "name": "SciTechDaily",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTUhJcld0WWwwVk5CSVo0VEI5MmJFcEt5cm95WHdNbWpRY3g5bTI4Ym1qUk8wUXV2VFdmY1Q4blVtbnFXbVdIbFhWWVZ3ekJwc0xKM3RPR2RMdWxTQUswaGltMDR2S3RURFBFX1dqOE42NENIQWoxeUFUQkw2d3ZOcGdadjVEc0poOG9rMmRLOFFtY1lyU09vQ0FSaW5rREJYdk0yY2p4ZElPSUJJMFdsSQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "title": "NSF's Very Large Array to provide 48-hour follow-up of Rubin alerts",
+   "agency": "nsf-doe",
+   "mission": "Vera C. Rubin Observatory",
+   "publishedAt": "2026-12-20T13:48:00.000Z",
+   "summary": "The U.S. NSF Very Large Array will offer radio follow-up observations within 48 hours of alerts issued by the Vera C. Rubin Observatory.",
+   "images": [],
+   "sources": [
+    {
+     "name": "Interesting Engineering",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS20za0NFRkNveXlzM0dFQTBXYmV2WXloU0QwMU5FMmh1cW5JWkpFVWRXVExVWkluUDNMelJxVGFPY2dwVlRGUHhMZ2ZYSDJ3Q01CakZSM3BEWVNGbTE3ang0ZU5zaEdBcW5FWHkwSUs0Y3Z6YnVqYUdrWDNTb2xoWFRxRzhfd0k?oc=5"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "title": "Europa Clipper images Earth on its way to Jupiter",
+   "agency": "nasa",
+   "mission": "Jupiter & Outer Planets",
+   "publishedAt": "2026-12-20T11:00:00.000Z",
+   "summary": "NASA's Europa Clipper captured new images of Earth during its passage by the planet en route to Jupiter.",
+   "images": [],
+   "sources": [
+    {
+     "name": "Live Science",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMVlpSzRsUEI0OEZQWTZRWHVfNDd1LWZNT3JRMDFuMTlwZEs5Si1xZjRJQlZyNnBIT1hVbjFwX01uY21TZUFBaHhPWlVHNV8zVDNSOE5teFVGN01lWXFvcVdaVzdEUklUWEJ5d3Q3bWV6QzJwV21SdU5BQUtBUlN3QW1heDlSNUF2clRUY0tETzBIenNqV0Fsa3JjRGpENmUxdEx6LUhNdkpKakFnQ2RWMkUwcDI3ZURoNXZfWm5pMi1fSUhkRE5TZUlnZHk0SGJSUEVwNEk1amJTQQ?oc=5"
+    },
+    {
+     "name": "Nautilus | Science Connected",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaklxUUFmYTlzUEdpaXUwOXBjQ2JqSFNVT1I3NkUxNlhjTzJWSkszVDRmY1dGYlNhdFkxTVhGU0VJQjdTUnoxSU5vQjZXM0hPcXZZZFBNTFJaRU44aF9fekwwaFgyZ3NxTXFzeS1iWTc4WjRNM3pOYllfLU9uekRVenpCTVV2V1dlUjZuTTZvWjdhNTVIQjlxMVlVcmtTVnJo?oc=5"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "title": "MetOp-SG-B1 launch on Ariane 6 postponed to 22 December",
+   "agency": "esa",
+   "mission": "Earth Observation",
+   "publishedAt": "2026-12-19T23:15:00.000Z",
+   "summary": "Unfavourable weather delayed the Ariane 6 launch of the MetOp-SG-B1 weather satellite. The launch is now planned for 22 December at 01:36 CET (21 December, 21:36 local time).",
+   "images": [
+    "https://media.esa.int/global/public/on-demand/image/2026/12/403081/image-thumb__403081__fit_large/metop-sg-b1-a6-fairing-1797000407.6bc3ac40.webp"
+   ],
+   "sources": [
+    {
+     "name": "ESA Top News",
+     "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "title": "NASA releases first images from the Nancy Grace Roman Space Telescope",
+   "agency": "nasa",
+   "mission": "Nancy Grace Roman Space Telescope",
+   "publishedAt": "2026-12-19T20:00:02.000Z",
+   "summary": "NASA has unveiled the first images from the Roman Space Telescope, wide-field infrared views containing billions of pixels. The release marks the start of the observatory's survey science.",
+   "images": [],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYkczNnJ5dTZ0VEZRVjRVZ2xLLUZXbzRTT3pYMHNxTlpOMGdjZXVNQWFFSGJvT2FBNlg2WTZBeEhpQ3NNUzFDSm1oVVVObFhjVFlMMV9wUEplSTFkTjNlX21ZS25TaFJHTWk0SVphd2Rtc1plMTBJQmlLNnhxTnZraVJvazlzMUoxWHE4UnpkU2M0ZEhzeDJDY2RBUzJHaXRLVDltMzAxQldZeEt0MXBWaG50Y0FPaU5YaUxmR0NUTDVWLW9zMEVXalZMZlhyNW1lSXlIWTZQM2g2R1E?oc=5"
+    },
+    {
+     "name": "Phys.org",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFeWF4cGRwYUg1a1hoMVo2VzZEOUdFVFc2XzFaZkw1T05RRVlEMThYWFFaaUxJZVhOSE1IdnFheUVzdUR1dVkzUXZLV0JxbGxsZjJyek0tVEE3Sk9Ja0s5eDZMWnFiNEtrQkM1LVNsbnpnaG1rOVEyVGczVQ?oc=5"
+    },
+    {
+     "name": "National Air and Space Museum",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOenRwVHEtekE4RHpja0QwX0JWTU5OeGVqWkxKZGlKdXRRMnRDczVMYVdwVHNwVzhqeG94bVVGTk43RnNkUl9kaGl1b04wS3EzeDZpT1FVWHc3R2tGU19xM0VDTFBla0pvR05STldFT080Q1p6TDZLd3JoQVhIejEtaUFLYkVFc3NhLWZRZWllSm10Mjdta0U2UjhiMkFpaDJBRm0tcGQ4Qm55cDVVNXhN?oc=5"
+    },
+    {
+     "name": "Science Daily",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HVm50S1NPRXZJdDduZHB6dDFyYUtBWVlBRUpXeUVVUnpTNzJObVlCMGo3Rmh4aWdPZW0zV3p6YVlNSjZORU9lUFpfRFBqSFJQck1WUy1uOGdWNDJ1aGI2ek1LUWNfTHJvQVVFajhiMA?oc=5"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "title": "LOXSAT payload to test cryogenic propellant management in orbit",
+   "agency": "nasa",
+   "mission": null,
+   "publishedAt": "2026-12-18T20:21:49.000Z",
+   "summary": "An upcoming launch from New Zealand will carry the NASA-supported Liquid Oxygen Flight Demonstration (LOXSAT), which will test several cryogenic fluid management technologies in low Earth orbit for future deep space propulsion.",
+   "images": [],
+   "sources": [
+    {
+     "name": "NASA News",
+     "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "title": "NASA sends single photons between an aircraft and a ground station",
+   "agency": "nasa",
+   "mission": null,
+   "publishedAt": "2026-12-18T19:22:10.000Z",
+   "summary": "In a first for U.S. researchers, NASA Glenn Research Center experts transmitted individual particles of light between an aircraft and a ground station, an early step toward secure quantum communications.",
+   "images": [],
+   "sources": [
+    {
+     "name": "NASA News",
+     "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "title": "AAS Nova highlights Rubin Observatory's 2026 asteroid discoveries",
+   "agency": "nsf-doe",
+   "mission": "Vera C. Rubin Observatory",
+   "publishedAt": "2026-12-18T19:19:20.000Z",
+   "summary": "AAS Nova's selections from 2026 include the large haul of asteroids discovered in Vera C. Rubin Observatory data.",
+   "images": [],
+   "sources": [
+    {
+     "name": "AAS Nova",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTmtCNWV6elVyYTFNQ3pWVWhMb1hWTUNlbkItTUhLU0ZjZlpVM2xFTDlQNUs3MVhza2M2cnBKeVJ5Vkx4Z3VkajZUT3VscnBCdXlFMTZkZnFsZ1ZSZ19XbDJXSWQ1UTRicXJVSTU0Z3h3akFWUTJIZTlBN0Q4QkpSdW0xLUFzNzdmZC0zVFV5cVhwZw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "title": "Dragonfly's gamma-ray and neutron spectrometer integrated with the rotorcraft",
+   "agency": "nasa",
+   "mission": "Jupiter & Outer Planets",
+   "publishedAt": "2026-12-18T16:56:28.000Z",
+   "summary": "Science instruments for NASA's Dragonfly continue to arrive at Johns Hopkins APL, where the rotorcraft is being assembled for its trip to Saturn's moon Titan. The latest, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), has been integrated.",
+   "images": [],
+   "sources": [
+    {
+     "name": "NASA News",
+     "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "title": "Webb finds evidence of some of the first stars forming from primordial gas",
+   "agency": "nasa",
+   "mission": "James Webb Space Telescope",
+   "publishedAt": "2026-12-18T13:00:00.000Z",
+   "summary": "Astronomers have long theorised that primordial clouds of hydrogen and helium remained undisturbed for hundreds of millions of years after the Big Bang before forming stars. The James Webb Space Telescope has provided the first evidence of such stars.",
+   "images": [
+    "https://media.esa.int/global/public/common/image/2026/11/402477/image-thumb__402477__fit_large/weic2623a.e1f794fa.webp"
+   ],
+   "sources": [
+    {
+     "name": "ESA Space Science",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "title": "Juno images Jupiter's volcanic moon Io",
+   "agency": "nasa",
+   "mission": "Jupiter & Outer Planets",
+   "publishedAt": "2026-12-18T07:28:50.000Z",
+   "summary": "NASA's Juno spacecraft captured an image of Io, Jupiter's most volcanically active moon, home to hundreds of volcanoes.",
+   "images": [],
+   "sources": [
+    {
+     "name": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUYzSV9Jblp2M3VHZ0Jja3BEdzl6NmpPMi1FR0M0MU5lOHBoR244MXBuVUhOM3NmNWE5V0FlV3ZQdmFmRmZaRjZyRFJnMk5VLUhBbjMtZFVvWUVydVRxYndHTmVyVXhEdVR6dEQyOUU1dElwM3FKNmFYcjg0ekt4ZkRMOGp0ZlVOZTJoYk5jUHl3dUM4ZzFNSldNRGgtSDZWcXRDYnZlUUJnanhnMmQyUUk0d2laQ2ZCR1FFam04NmxvUnprTXVQTElsRDYtOWxTanhuZVBBUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "title": "ISRO lists Gaganyaan progress, with no G1 launch date yet",
+   "agency": "isro",
+   "mission": "Gaganyaan",
+   "publishedAt": "2026-12-18T02:15:22.000Z",
+   "summary": "ISRO set out progress on the Gaganyaan human spaceflight programme but did not announce a date for the first uncrewed G1 mission.",
+   "images": [],
+   "sources": [
+    {
+     "name": "The New Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNnlwSFBmM2xGN3ljUGVSbTdEajRXcUJmeDd0bEJDbnFmR0NnczA0WkJYS1FtZ1NRUV9IVDhSVmp4T0JkcExkSUhoN3NPdG9TbWE1NWhXY3lHTVEwV1FDemJEX2dPZ2VHZGRoSUJvd05tZDN1TmZ3ckNkUGNaRWhSczYxY2xCYkpRZFROTDk4bWIwbWV5Ui1FOUJIdDc0SjZHclpOQjdTWFE3VUkwbmdpVFZucGFNZkMwZUw00gHIAUFVX3lxTE1Ha2U1Rk1WY2prMENueVllMDRoWDFYN3hkaV96Q3ZGbXo1VWJRLW1QS0FGSmJORVVkSXF3cHU3WkU4Nldnb0djVV84V3h6QWsxWWFHU0IxUGllS3VTcXI3allLNkloVl91aHNOQkZyenZ3dGphdy1qQ0V1WVFzOTRnbnJ1MzJIVjQ2NGJXZW1Mem1sclhVTU1mOG9Qa1A3WGhrRWFjN3B5N2kxZUhURVVwRzJtb0hKNmNWTnFYaFVpVTBSNDU0YjVU?oc=5"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "title": "Solar Orbiter's teamwork with Parker Solar Probe",
+   "agency": "esa",
+   "mission": "Solar Missions",
+   "publishedAt": "2026-12-17T22:56:54.000Z",
+   "summary": "An ESA article covers how Solar Orbiter works together with NASA's Parker Solar Probe in studying the Sun.",
+   "images": [],
+   "sources": [
+    {
+     "name": "ESA",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMGxzUlZNZzJOT0Q0SjRUbDdBUTlya1VZMElFLU5hUnQ1UmhydG9YRzY0dXJTcDRGZ1hwb2lRWDlWTWRWOGllVzk4b094eGRFSGt2MVN2VmVZRU5jaDFKNmsyNnlPaFNyYV9RQWlMODhBdkwwM2Fyakc1cS1JdlFBWUJOcTdqdXlfcFNFSWxETkFmZlRoTHVIblBmUkJuRGdtYUNVRHBnZXVIazQt?oc=5"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "title": "Hubble Picture of the Month: the Northern Coalsack Nebula",
+   "agency": "nasa",
+   "mission": "Hubble Space Telescope",
+   "publishedAt": "2026-12-17T17:15:00.000Z",
+   "summary": "The final ESA/Hubble Picture of the Month of 2026 shows the Northern Coalsack Nebula, a rarely seen star-forming region first identified in Hubble images.",
+   "images": [
+    "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg"
+   ],
+   "sources": [
+    {
+     "name": "NASA Image of the Day",
+     "url": "https://www.nasa.gov/image-detail/northern-coalsack-nebula/"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "title": "Hera returns its most detailed view yet of Didymos and Dimorphos",
+   "agency": "esa",
+   "mission": "Hera",
+   "publishedAt": "2026-12-17T10:47:07.000Z",
+   "summary": "ESA's Hera mission has moved closer to its target asteroids and returned the most detailed images so far of Didymos and its moonlet Dimorphos.",
+   "images": [
+    "https://media.esa.int/global/public/common/misc/2026/12/403187/image-thumb__403187__fit_large/ds9-dec17.eeb1abdb.webp"
+   ],
+   "sources": [
+    {
+     "name": "ESA Top News",
+     "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "title": "OSIRIS-APEX image of Earth from a distance",
+   "agency": "nasa",
+   "mission": "OSIRIS-APEX",
+   "publishedAt": "2026-12-16T16:56:00.000Z",
+   "summary": "NASA's OSIRIS-APEX imaged Earth on 23 September 2025 as it passed about 2,100 miles (3,400 km) above the planet's surface.",
+   "images": [
+    "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png"
+   ],
+   "sources": [
+    {
+     "name": "NASA Image of the Day",
+     "url": "https://www.nasa.gov/image-detail/earth-from-distance-ega/"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "title": "MMX's Super Hi-Vision Camera returns its first images",
+   "agency": "jaxa",
+   "mission": "MMX (Martian Moons eXploration)",
+   "publishedAt": "2026-12-16T02:00:00.000Z",
+   "summary": "JAXA announced that the Super Hi-Vision Camera aboard the Martian Moons eXploration (MMX) spacecraft has successfully acquired images.",
+   "images": [],
+   "sources": [
+    {
+     "name": "JAXA Press Releases",
+     "url": "https://global.jaxa.jp/press/2026/12/20261216-1_e.html"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "title": "Asteroid Institute finds more than 6,000 new solar system objects in Rubin data",
+   "agency": "nsf-doe",
+   "mission": "Vera C. Rubin Observatory",
+   "publishedAt": "2026-12-15T23:10:24.000Z",
+   "summary": "The Asteroid Institute reports discovering more than 6,000 previously unknown solar system objects in data from the Vera C. Rubin Observatory.",
+   "images": [],
+   "sources": [
+    {
+     "name": "EurekAlert!",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DOTdvYm5xYV9ZakpvMzAxTmg4UzlvLXkycFpWYU5lRU5rd29yVHBpRU5FZzBEM01fcHRPVktIQ2pROG5QeXF5U0NCRF9wR2RvVG1mMTI2TkFtc1VY?oc=5"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "title": "Roman Space Telescope arrives at its orbital parking spot",
+   "agency": "nasa",
+   "mission": "Nancy Grace Roman Space Telescope",
+   "publishedAt": "2026-12-15T18:00:00.000Z",
+   "summary": "NASA's Roman Space Telescope has arrived at its operating orbit, ready to begin observing the cosmos.",
+   "images": [],
+   "sources": [
+    {
+     "name": "Space",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWjAwUHBKdDhCNEpKRDNBNGQ4WUEyZF9fZHZTX0tnWnc3Vm5GTHV2YW5aNGxkc1A4VVFFaTdyaGJrekhjblFpZEVOM1VDSUFkRE51NDBIazJONlp6M1dYYUdYbHBORXQ0dTF3NWVReEdlRWY1aW51NTc0OHNjRDNHRWhqN2w1cUNPVG1vYmpRWWlsZFVBdTR4RWJaY3M2cnpmbEE5ZnNLX1lXRUJCR1I4cWF3LW1tdzZZRW9fY2Nld1NvVkY0OUgyNTdCX2tHcTFXc1pxRjhLRDg?oc=5"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "title": "ISRO validates new main parachute design for Gaganyaan",
+   "agency": "isro",
+   "mission": "Gaganyaan",
+   "publishedAt": "2026-12-15T17:03:08.000Z",
+   "summary": "ISRO conducted a validation test of a new design of the main parachute for the Gaganyaan crew module.",
+   "images": [],
+   "sources": [
+    {
+     "name": "ISRO",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51YnktLTJKSHRDeFhfZzFaS1lUdk41dEc1SVpPaEhGc2RObTY0SzVMSWpaQ2RhMXNxZWk3WDJBdlFvOGc0bG1yZDNSR3VLdk5zRFgzVVZocmNVWm16cGlCdFdxZ1NVX3h4SjFhcHlsb2lTaFZZSkpfSkFWRQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "title": "ESA Member States back European astronaut transport, Moon and Mars plans",
+   "agency": "esa",
+   "mission": null,
+   "publishedAt": "2026-12-15T16:00:00.000Z",
+   "summary": "Meeting in Rome on 15 December, ESA Member States took steps toward a European capability to transport astronauts to space, a stronger European presence on the Moon and sustained robotic exploration of Mars.",
+   "images": [
+    "https://media.esa.int/global/public/common/image/2026/12/403126/image-thumb__403126__fit_large/103171.f1d359a6.webp"
+   ],
+   "sources": [
+    {
+     "name": "ESA Top News",
+     "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "title": "VIIRS images twin cyclones on either side of the equator",
+   "agency": "nasa",
+   "mission": "Earth Observation",
+   "publishedAt": "2026-12-14T19:09:00.000Z",
+   "summary": "The VIIRS instrument on the NOAA-20 satellite imaged twin tropical cyclones spinning in opposite directions on either side of the equator over the Indian Ocean on 10 December 2026.",
+   "images": [
+    "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg"
+   ],
+   "sources": [
+    {
+     "name": "NASA Image of the Day",
+     "url": "https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/"
+    }
+   ]
+  }
+ ]
+}
